@@ -1,0 +1,11 @@
+{
+    "model": "Mask R-CNN (Detectron2)",
+    "total_frames": 1763,
+    "pure_inference_ms_mean": 147.92,
+    "pure_inference_ms_p95": 167.9,
+    "pure_fps": 6.8,
+    "pipeline_fps": 4.2,
+    "peak_vram_mb": 584.2,
+    "avg_detections_per_frame": 6.53,
+    "mean_confidence": 0.748
+}

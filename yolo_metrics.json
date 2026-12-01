@@ -1,0 +1,11 @@
+{
+    "model": "YOLOv8",
+    "total_frames": 1763,
+    "pure_inference_ms_mean": 13.14,
+    "pure_inference_ms_p95": 18.57,
+    "pure_fps": 76.1,
+    "pipeline_fps": 43.1,
+    "peak_vram_mb": 97.3,
+    "avg_detections_per_frame": 3.73,
+    "mean_confidence": 0.725
+}
