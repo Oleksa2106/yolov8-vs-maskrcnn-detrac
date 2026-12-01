@@ -75,7 +75,7 @@
 ### 2. Клонування репозиторію
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/Oleksa2106/yolov8-vs-maskrcnn-detrac
 cd your-repo-name
 ```
 
@@ -138,4 +138,5 @@ pip install --no-build-isolation --no-cache-dir "git+https://github.com/facebook
 
 ## 📷 Приклади / скриншоти
 
-*(Додайте сюди порівняльні кадри роботи YOLOv8 та Mask R-CNN, графіки навчання `results.png` або скріншоти консольного виводу бенчмарків)*
+<img width="1792" height="2400" alt="yolo_vs_mask" src="https://github.com/user-attachments/assets/76032f37-fc38-4ef6-a768-538738637e88" />
+
